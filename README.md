@@ -2,7 +2,7 @@
 
 <p align="center">
   <b>ML Systems Engineer</b> · LLM Inference · RAG · Production ML<br/>
-  MS Computer Engineering (ML) @ San José State University · 4.0 GPA · Graduating May 2027
+  MS Computer Engineering (ML) @ San José State University · 3.94.0 GPA · Graduating May 2027
 </p>
 
 <p align="center">
